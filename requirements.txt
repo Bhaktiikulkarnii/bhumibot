@@ -1,0 +1,4 @@
+flask
+gunicorn
+fuzzywuzzy
+python-Levenshtein
